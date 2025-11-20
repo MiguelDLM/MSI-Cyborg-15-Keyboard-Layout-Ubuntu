@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+# Pre-removal: attempt to refresh xkb-data after removal
+if command -v dpkg-reconfigure >/dev/null 2>&1; then
+  dpkg-reconfigure xkb-data || true
+fi
+exit 0

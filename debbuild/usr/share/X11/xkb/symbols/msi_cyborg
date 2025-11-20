@@ -1,0 +1,98 @@
+// MSI Cyborg 15 — layout personalizado (pulido)
+// Variant: default
+// Coloca este archivo en /usr/share/X11/xkb/symbols/msi_cyborg
+// Este fichero es una versión formateada para facilitar lectura y mantenimiento.
+
+default partial alphanumeric_keys
+xkb_symbols "default" {
+
+    name[Group1] = "Español — Teclado físico MSI Cyborg 15";
+
+    // --------------------------------------------------------------------
+    // FILA NÚMEROS (DE IZQUIERDA A DERECHA)
+    // Niveles: base / Shift / AltGr
+    // --------------------------------------------------------------------
+    key <TLDE> { [ degree, ordfeminine, backslash ] };   // '°' / 'ª' / '\\'
+    key <AE01> { [ 1, exclam, bar ] };                   // '1' / '!' / '|'
+    key <AE02> { [ 2, quotedbl, at ] };                 // '2' / '"' / '@'
+    key <AE03> { [ 3, numbersign, periodcentered ] };   // '3' / '#' / '·'
+    key <AE04> { [ 4, dollar ] };                       // '4' / '$'
+    key <AE05> { [ 5, percent ] };                      // '5' / '%'
+    key <AE06> { [ 6, ampersand, notsign ] };           // '6' / '&' / '¬'
+    key <AE07> { [ 7, slash ] };                        // '7' / '/'
+    key <AE08> { [ 8, parenleft ] };                    // '8' / '('
+    key <AE09> { [ 9, parenright ] };                   // '9' / ')'
+    key <AE10> { [ 0, equal ] };                        // '0' / '='
+    key <AE11> { [ apostrophe, question ] };            // '\'' / '?'
+    key <AE12> { [ exclamdown, questiondown ] };        // '¡' / '¿'
+
+    // --------------------------------------------------------------------
+    // FILA QWERTY (SEGUNDA FILA)
+    // --------------------------------------------------------------------
+    key <AD01> { [ q, Q ] };
+    key <AD02> { [ w, W ] };
+    key <AD03> { [ e, E, EuroSign ] };
+    key <AD04> { [ r, R ] };
+    key <AD05> { [ t, T ] };
+    key <AD06> { [ y, Y ] };
+    key <AD07> { [ u, U ] };
+    key <AD08> { [ i, I ] };
+    key <AD09> { [ o, O ] };
+    key <AD10> { [ p, P ] };
+    key <AD11> { [ grave, asciicircum, bracketleft ] }; // '`' / '^' / '['
+    key <AD12> { [ plus, asterisk, bracketright ] };  // '+' / '*' / ']'
+    key <BKSL> { [ ccedilla, Ccedilla, braceright ] };// 'ç' / 'Ç' / '}'
+
+    // --------------------------------------------------------------------
+    // FILA ASDF (TERCERA FILA)
+    // --------------------------------------------------------------------
+    key <AC01> { [ a, A ] };
+    key <AC02> { [ s, S ] };
+    key <AC03> { [ d, D ] };
+    key <AC04> { [ f, F ] };
+    key <AC05> { [ g, G ] };
+    key <AC06> { [ h, H ] };
+    key <AC07> { [ j, J ] };
+    key <AC08> { [ k, K ] };
+    key <AC09> { [ l, L ] };
+    key <AC10> { [ ntilde, Ntilde ] };               // 'ñ' / 'Ñ'
+    key <AC11> { [ dead_acute, dead_diaeresis, braceleft ] }; // dead-acute / dead-¨ / '{'
+
+    // --------------------------------------------------------------------
+    // FILA ZXCV (CUARTA FILA)
+    // --------------------------------------------------------------------
+    key <AB01> { [ z, Z ] };
+    key <AB02> { [ x, X ] };
+    key <AB03> { [ c, C ] };
+    key <AB04> { [ v, V ] };
+    key <AB05> { [ b, B ] };
+    key <AB06> { [ n, N ] };
+    key <AB07> { [ m, M ] };
+    key <AB08> { [ comma, semicolon ] };              // ',' / ';'
+    key <AB09> { [ period, colon ] };                // '.' / ':'
+    key <AB10> { [ minus, underscore ] };            // '-' / '_'
+
+    // TECLA ADICIONAL JUNTO A ALTGR
+    key <LSGT> { [ less, greater ] };                // '<' / '>'
+
+    // --------------------------------------------------------------------
+    // PAD NUMÉRICO
+    // --------------------------------------------------------------------
+    key <KP7>  { [ KP_Home,   7 ] };
+    key <KP8>  { [ KP_Up,     8 ] };
+    key <KP9>  { [ KP_Prior,  9 ] };
+    key <KP4>  { [ KP_Left,   4 ] };
+    key <KP5>  { [ KP_Begin,  5 ] };
+    key <KP6>  { [ KP_Right,  6 ] };
+    key <KP1>  { [ KP_End,    1 ] };
+    key <KP2>  { [ KP_Down,   2 ] };
+    key <KP3>  { [ KP_Next,   3 ] };
+    key <KP0>  { [ KP_Insert, 0 ] };
+    key <KPDL> { [ KP_Delete, period ] };
+
+    // --------------------------------------------------------------------
+    // MODIFICADORES
+    // --------------------------------------------------------------------
+    include "level3(ralt_switch)"
+
+};

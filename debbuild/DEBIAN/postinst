@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+# Post-install: ensure file perms and refresh xkb-data so layout is available
+chmod 644 /usr/share/X11/xkb/symbols/msi_cyborg || true
+if command -v dpkg-reconfigure >/dev/null 2>&1; then
+  dpkg-reconfigure xkb-data || true
+fi
+exit 0

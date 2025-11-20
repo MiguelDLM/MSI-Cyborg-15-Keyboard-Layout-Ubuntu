@@ -1,0 +1,21 @@
+Package: msi-cyborg-xkb
+Version: 1.0.0
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Miguel Díaz de León <migueldlm1307@gmail.com>
+Depends: xkb-data
+Description: XKB layout for MSI Cyborg 15 (symbols matching the physical keyboard)
+ This package installs a custom XKB symbols file for the MSI Cyborg 15
+ keyboard into `/usr/share/X11/xkb/symbols/msi_cyborg` and triggers a
+ system refresh of the XKB database so the layout becomes available.
+ .
+ Tested: Ubuntu 24.04 LTS (manual testing in Xorg session).
+ .
+ Disclaimer: Use at your own risk. This package replaces/overlays a
+ symbols file under `/usr/share/X11/xkb/symbols/`. Back up any existing
+ files before installing. The package is provided as-is; it makes no
+ warranty and the maintainer is not responsible for system-specific
+ issues. Advanced users who wish to modify mappings should edit the
+ `.xkb` source in the repository and rebuild the package (instructions
+ provided in the project README).
